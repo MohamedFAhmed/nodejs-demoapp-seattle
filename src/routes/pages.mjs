@@ -87,6 +87,15 @@ router.get('/weather', function (req, res, next) {
 })
 
 // =======================================================================
+// Get Seattle weather page
+// =======================================================================
+router.get('/weather/seattle', function (req, res, next) {
+  res.render('weather-seattle', {
+    title: 'Node DemoApp: Seattle Weather',
+  })
+})
+
+// =======================================================================
 // Tools page
 // =======================================================================
 router.get('/tools', function (req, res, next) {
